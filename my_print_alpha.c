@@ -6,13 +6,11 @@
 */
 
 
-int    my_print_alpha(void)
+int my_print_alpha(void)
 {
+    int compteur = 97;
 
- int compteur = 97;
-
-     while (compteur < 123)
-    {
+    while (compteur < 123) {
         int print;
 
         print = ("%c",compteur);
