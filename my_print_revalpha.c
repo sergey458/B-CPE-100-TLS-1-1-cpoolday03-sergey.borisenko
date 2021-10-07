@@ -3,8 +3,7 @@
 ** Alphabet à l'envers
 ** File description:
 ** C program
-*/    
-
+*/
 int my_print_revalpha(void)
 {
     int compteur = 122;
