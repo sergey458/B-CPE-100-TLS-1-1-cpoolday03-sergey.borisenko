@@ -13,6 +13,7 @@ int my_print_comb(void)
     int c = 50;
     int d = 44;
     int e = 32;
+    int nbr = 0;
 
     while (compteur < 1) {
         if (a < b < c ) {
@@ -22,34 +23,29 @@ int my_print_comb(void)
             my_putchar(print);
             print = ("%c",c);
             my_putchar(print);
-            print = ("%c",d);
-	    my_putchar(print);
-            print = ("%c",e);
-            my_putchar(print);
         }
         if (c == 57) {
-            c = 48;
-	}
-        else {
+            b = b + 1;
+            c = b + 1;
+            nbr = 1;
+        }
+        if (c < 58 && nbr == 0) {
             c = c + 1;
         }
-        if (b == 56) {
-            b = 48;
-        }
-        if (b == 48) {
-	    a = a + 1;
-        }
-        if (c == 48) {
-            b = b + 1;
-        }
-        if (b <= a && b!=a) {
+        nbr = 0;
+        if (b == 57) {
+            a = a + 1;
             b = a + 1;
-        }
-        if (c <= b) {
-	    c = b + 1;
+            c = b + 1;
         }
         if (a == 56) {
-            compteur++;
+            compteur = 1;
         }
+         if (a < 56) {
+             print = ("%c",d);
+             my_putchar(print);
+             print = ("%c",e);
+             my_putchar(print);
+         }
     }
 }
