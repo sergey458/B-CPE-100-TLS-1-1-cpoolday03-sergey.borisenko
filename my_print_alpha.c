@@ -4,8 +4,6 @@
 ** File description:
 ** C program
 */
-
-
 int my_print_alpha(void)
 {
     int compteur = 97;
@@ -13,7 +11,7 @@ int my_print_alpha(void)
     while (compteur < 123) {
         int print;
 
-        print = ("%c",compteur);
+        print = ("%c", compteur);
         my_putchar(print);
         compteur++;
     }
