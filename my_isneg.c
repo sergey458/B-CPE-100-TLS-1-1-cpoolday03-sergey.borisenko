@@ -7,14 +7,14 @@
 int my_isneg(int n)
 {
     int print;
-    int	a = 80;    
+    int	a = 80;
     int b = 78;
     if (n >= 0) {
-        print = ("%c",a);
+        print = ("%c", a);
         my_putchar(print);
     }
     else {
- 	print =	("%c",b);
+ 	print =	("%c", b);
         my_putchar(print);
-    }    
+    }
 }
